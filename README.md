@@ -12,7 +12,7 @@ The Syndera app lives at [syndera.app](https://syndera.app). Syndera is built by
 - Upload photos and videos to your media library.
 - See how each post did.
 
-Meta ads are submitted and waiting on review from Meta. We'll update this page when Meta boosts are live.
+Boosts on Instagram and Facebook are waiting on Meta’s review. We’ll update this page when they’re live.
 
 ## Approve before anything goes out
 
@@ -60,7 +60,7 @@ Cursor asks you to sign in to Syndera the first time it connects.
 
 ## Tools
 
-The server has 57 tools. These are the ones you'll use most.
+These are the tools you’ll use most.
 
 | Tool | What it does |
 | --- | --- |
@@ -116,6 +116,10 @@ The REST API is at `https://api.syndera.app/v1`. It uses the same API keys as th
 ## Help
 
 Open an issue in this repo, or write to us through [syndera.app](https://syndera.app).
+
+## Privacy
+
+What Syndera collects, how it’s used and how long it’s kept: [syndera.app/privacy](https://syndera.app/privacy).
 
 ## Licence
 
