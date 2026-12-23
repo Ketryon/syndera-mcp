@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "app.syndera/syndera",
+  "title": "Syndera",
+  "description": "A plain social media scheduler. Schedule posts from your assistant and approve them first.",
+  "version": "1.0.0",
+  "websiteUrl": "https://syndera.app",
+  "repository": {
+    "url": "https://github.com/Ketryon/syndera-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.syndera.app/mcp"
+    }
+  ]
+}
