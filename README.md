@@ -8,11 +8,9 @@ The Syndera app lives at [syndera.app](https://syndera.app). Syndera is built by
 
 - Plan, draft and schedule posts across your brands.
 - Publish to Instagram, Facebook, LinkedIn, X, TikTok and YouTube.
-- Boost a post with ads on X, TikTok and LinkedIn.
+- Boost a post with ads on Instagram, Facebook, X, TikTok and LinkedIn.
 - Upload photos and videos to your media library.
 - See how each post did.
-
-Boosts on Instagram and Facebook are waiting on Meta’s review. We’ll update this page when they’re live.
 
 ## Approve before anything goes out
 
@@ -79,6 +77,7 @@ These are the tools you’ll use most.
 | `start_x_boost` | Proposes a boost on X |
 | `start_tiktok_boost` | Proposes a boost on TikTok |
 | `start_linkedin_boost` | Proposes a boost on LinkedIn |
+| `start_meta_boost` | Proposes a boost on Instagram or Facebook |
 | `get_plan` | Shows your plan and what you've used |
 | `get_settings` | Shows your settings |
 
