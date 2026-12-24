@@ -14,9 +14,9 @@ The Syndera app lives at [syndera.app](https://syndera.app). Syndera is built by
 
 ## Approve before anything goes out
 
-This setting is on by default. Posts your assistant schedules or publishes stay in Syndera as drafts with their scheduled time. You read them and schedule them yourself in the app. A boost waits as a proposal until you approve it.
+This setting is on by default. Posts your assistant schedules or publishes stay in Syndera as drafts with their scheduled time. You read them and schedule them yourself in the app.
 
-You can change this in Syndera under Settings → API & assistants.
+You can change this in Syndera under Settings → API & assistants. A boost from your assistant always waits as a proposal until you approve it, whatever the setting, and only you can resume a paused boost.
 
 ## Server URL
 
