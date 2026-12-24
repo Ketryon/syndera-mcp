@@ -73,6 +73,8 @@ These are the tools you’ll use most.
 | `list_posts` | Lists posts and their schedule |
 | `get_post` | Shows one post and how it did |
 | `list_media` | Lists your photos and videos |
+| `start_upload` | Starts adding a file to your media library |
+| `finish_upload` | Adds the uploaded file to a brand’s library |
 | `combine_images` | Combines several images into one post |
 | `start_x_boost` | Proposes a boost on X |
 | `start_tiktok_boost` | Proposes a boost on TikTok |
